@@ -40,5 +40,5 @@ Built for **Arbiter Hacks V1 (General Track)**.
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/](https://github.com/)Harish12411/Air-Cursor.git
+https://github.com/Harish12411/Air-Cursor.git
 cd Air-Cursor
